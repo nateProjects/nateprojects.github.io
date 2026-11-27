@@ -2,11 +2,16 @@
 
 Source for https://nateprojects.github.io, built by GitHub Pages using
 [Jekyll](https://jekyllrb.com) and the [Minima](https://github.com/jekyll/minima) theme.
-GitHub builds the site automatically every time you push to `main` (it takes a minute or two).
+GitHub builds the site automatically every time something is pushed to `main` (it takes a minute or two).
+
+Posts and pages are written in the Obsidian vault at
+`Writing Projects/Blogs/creativebyways/`, which mirrors this repo, and are
+published with the Enveloppe plugin (see below). They can also be edited here
+directly.
 
 ## Adding a post
 
-1. Create a file in `_posts/` named `YYYY-MM-DD-short-title.md`, e.g.
+1. Create a note in `_posts/` named `YYYY-MM-DD-short-title.md`, e.g.
    `_posts/2026-12-01-winter-update.md`. The date and name become the post's
    date and web address (`/winter-update/`).
 2. Start it with this header, then write the post in Markdown underneath:
@@ -15,6 +20,7 @@ GitHub builds the site automatically every time you push to `main` (it takes a m
    ---
    title: "Winter Update"
    tags: [Games]
+   share: true
    ---
 
    The first paragraph is used as the preview on the home page.
@@ -23,38 +29,50 @@ GitHub builds the site automatically every time you push to `main` (it takes a m
 
    Some **bold**, some *italic*, and a [link](https://example.com).
 
-   ![Screenshot of the game](/media/posts/winter-update/screenshot.png)
+   ![Screenshot of the game](../media/posts/winter-update/screenshot.png)
    ```
 
 3. Put any images in a folder under `media/posts/`, e.g. `media/posts/winter-update/`,
-   and reference them as shown above.
-4. Commit and push:
-
-   ```sh
-   git add .
-   git commit -m "Add winter update post"
-   git push
-   ```
-
-You can also do all of this in the browser on github.com: open the `_posts`
-folder, choose **Add file → Create new file**, and commit. Images can be
-added with **Add file → Upload files**.
+   and link them as `../media/posts/...` as shown above. That form shows the
+   image in Obsidian and works on the website. Obsidian's `![[image.png]]`
+   embeds also work; Enveloppe converts them when publishing.
+4. Publish it: with the note open in Obsidian, run **Enveloppe: Upload single
+   current active note** from the command palette (Cmd+P). **Enveloppe: Upload
+   only new notes** sends every shared note not yet on GitHub. Or, without
+   Obsidian, commit and push it to this repo.
 
 ### Optional header fields
 
 | Field | What it does |
 |---|---|
+| `share: true` | Lets Enveloppe publish the note. Without it the note stays private to the vault. |
 | `tags: [Games, Writing]` | Adds the post to tag pages. A new tag also needs a page in `tags/` (copy `tags/games.html` and change the names). |
 | `image: /media/posts/winter-update/cover.png` | A cover image shown at the top of the post. |
 | `excerpt: "..."` | Custom preview text for the home page instead of the first paragraph. |
 | `date: 2026-12-01 18:30:00 +0000` | Exact publish time (otherwise taken from the file name). |
-| `published: false` | Keeps a draft out of the live site. |
+| `published: false` | Keeps a draft off the live site even if it is uploaded. |
 
 ## Pages
 
-`creative-resume.html` and `curriculum-vitae.html` are the pages in the top
-menu. The menu order is set by `header_pages` in `_config.yml`. A new page can
-be a Markdown file with `layout: page`, `title:` and `permalink:` in its header.
+`pages/creative-resume.md` and `pages/curriculum-vitae.md` are the pages in the
+top menu. The menu order is set by `header_pages` in `_config.yml`. A new page
+goes in `pages/` with `layout: page`, `title:`, `permalink:` and `share: true` in its header.
+
+## Publishing from Obsidian (Enveloppe)
+
+Enveloppe uploads notes marked `share: true`, plus the images they embed, from
+the vault to this repo. It is set up to:
+
+- upload to `nateProjects/nateprojects.github.io`, branch `main`
+- use each note's vault path, with `Writing Projects/Blogs/creativebyways/`
+  removed, so `_posts/x.md` in the vault becomes `_posts/x.md` here
+- leave auto-clean **off**, so it never deletes anything from the repo. To remove
+  a post, delete it here on GitHub as well as in the vault.
+
+It only sends notes and images. The theme files (`_config.yml`, `_layouts/`,
+`_includes/`, `assets/`, `tags/`, `feed.json`) are maintained in this repo; the
+copies in the vault are for reference. If you change them here, recopy them
+into the vault, and vice versa.
 
 ## Previewing locally (optional)
 
@@ -65,7 +83,8 @@ and open http://localhost:4000.
 
 | Path | Contents |
 |---|---|
-| `_posts/` | Blog posts. Older posts imported from WordPress/Publii are `.html`; new ones can be `.md`. |
+| `_posts/` | Blog posts (Markdown). |
+| `pages/` | Menu pages (Markdown). |
 | `media/` | Images. |
 | `_layouts/`, `_includes/`, `assets/main.scss` | Small overrides of the Minima theme (pagination, tags, previous/next links). |
 | `_config.yml` | Site title, menu, posts per page. |

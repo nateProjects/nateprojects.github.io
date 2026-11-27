@@ -23,8 +23,8 @@ show_excerpts: true
 
 # Links shown in the header menu, in this order
 header_pages:
-  - creative-resume.html
-  - curriculum-vitae.html
+  - pages/creative-resume.md
+  - pages/curriculum-vitae.md
   - tags/index.html
 
 minima:
