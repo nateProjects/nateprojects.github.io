@@ -4,6 +4,7 @@ title: "I, Butterfly"
 date: 2015-03-18 12:00:00 +0000
 permalink: /i-butterfly/
 excerpt: "I entered the Ludum Dare 48 hour game creation competition and sort-of completed it. My interactive fiction game was loosely based on a short story..."
+tags: ["form/blog-post", "blog/creativebyways"]
 share: true
 ---
 

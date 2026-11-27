@@ -4,6 +4,7 @@ title: "Bootyful Demake"
 date: 2017-04-03 16:45:00 +0000
 permalink: /bootyful-demake/
 excerpt: "Back in the mid-1980s I bought a ZX Spectrum computer game with my pocket money called Booty. I found playing the game to be both fun..."
+tags: ["form/blog-post", "blog/creativebyways"]
 share: true
 ---
 

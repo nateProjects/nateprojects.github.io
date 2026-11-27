@@ -3,7 +3,7 @@ layout: post
 title: "Retro Text & Video Games"
 date: 2026-08-09 08:59:00 +0000
 permalink: /retro-text-video-games/
-tags: ["Games"]
+tags: ["Games", "form/blog-post", "blog/creativebyways"]
 excerpt: "Over the last few months I’ve been playing with creating retro text games and porting games to retro game platforms. I was working on designing..."
 share: true
 ---

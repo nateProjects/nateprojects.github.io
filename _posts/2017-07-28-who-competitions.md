@@ -4,6 +4,7 @@ title: "Who Competitions"
 date: 2017-07-28 03:05:00 +0000
 permalink: /who-competitions/
 excerpt: "I wrote a little Doctor Who fan fiction in May for an online competition. Toward the end of June I entered a major competition to..."
+tags: ["form/blog-post", "blog/creativebyways"]
 share: true
 ---
 

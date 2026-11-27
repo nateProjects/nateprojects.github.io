@@ -4,6 +4,7 @@ title: "Wanted Hero Board Game"
 date: 2014-02-06 12:00:00 +0000
 permalink: /wanted-hero-board-game/
 excerpt: "In 2013 I spent several months designing, testing and revising a card-based board game, which contains many of the same elements as RPG Games, but..."
+tags: ["form/blog-post", "blog/creativebyways"]
 share: true
 ---
 

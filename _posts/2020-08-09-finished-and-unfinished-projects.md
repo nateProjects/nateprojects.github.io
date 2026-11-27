@@ -3,7 +3,7 @@ layout: post
 title: "Finished & Unfinished Projects"
 date: 2020-08-09 10:56:00 +0000
 permalink: /finished-and-unfinished-projects/
-tags: ["Games"]
+tags: ["Games", "form/blog-post", "blog/creativebyways"]
 excerpt: "I entered the Who script competition again last month with a Lovecraftian adventure: The tenth Doctor and Martha arrive in a bazaar in early 20th..."
 share: true
 ---

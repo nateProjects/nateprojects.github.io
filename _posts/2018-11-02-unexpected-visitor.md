@@ -5,6 +5,7 @@ date: 2018-11-02 22:46:00 +0000
 permalink: /unexpected-visitor/
 excerpt: "This started as a short story crossover between Les Miserables and War of the Worlds. I felt it had potential as an interactive story in..."
 image: /media/posts/22/war1.jpeg
+tags: ["form/blog-post", "blog/creativebyways"]
 share: true
 ---
 

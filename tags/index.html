@@ -7,10 +7,10 @@ redirect_from:
 ---
 <ul>
 {%- assign tags = site.tags | sort -%}
-{%- for tag in tags %}
+{%- for tag in tags %}{% unless tag[0] contains '/' %}
   {%- assign tslug = tag[0] | slugify %}
   <li><a href="{{ '/tags/' | append: tslug | append: '/' | relative_url }}">{{ tag[0] }}</a> ({{ tag[1].size }})</li>
-{%- endfor %}
+{%- endunless %}{% endfor %}
 </ul>
 
 <h2>All posts</h2>

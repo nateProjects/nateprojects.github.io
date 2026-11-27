@@ -3,7 +3,7 @@
   {%- for post in include.posts -%}
   <li>
     <span class="post-meta">{{ post.date | date: date_format }}
-      {%- for tag in post.tags %}{% assign tslug = tag | slugify %} · <a href="{{ '/tags/' | append: tslug | append: '/' | relative_url }}">{{ tag }}</a>{% endfor -%}
+      {%- for tag in post.tags %}{% unless tag contains '/' %}{% assign tslug = tag | slugify %} · <a href="{{ '/tags/' | append: tslug | append: '/' | relative_url }}">{{ tag }}</a>{% endunless %}{% endfor -%}
     </span>
     <h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
     {%- if site.show_excerpts and include.excerpts != false %}

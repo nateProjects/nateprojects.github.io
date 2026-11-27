@@ -4,6 +4,7 @@ title: "PicoDiver"
 date: 2018-05-27 11:37:00 +0000
 permalink: /picodiver/
 excerpt: "I coded a demake of the secret 'Booty' easter-egg game, originally created by John F. Cain for the ZX Spectrum in 1984, and recreated by..."
+tags: ["form/blog-post", "blog/creativebyways"]
 share: true
 ---
 

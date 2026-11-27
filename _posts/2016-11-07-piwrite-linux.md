@@ -4,6 +4,7 @@ title: "PiWrite Linux"
 date: 2016-11-07 12:00:00 +0000
 permalink: /piwrite-linux/
 excerpt: "Like many a System Administrator I have highly customized versions of Linux for the server or desktop, and I've used and altered the Linux-based Raspberry..."
+tags: ["form/blog-post", "blog/creativebyways"]
 share: true
 ---
 

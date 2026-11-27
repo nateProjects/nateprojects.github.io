@@ -9,7 +9,7 @@ layout: default
       {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
       <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: date_format }}</time>
       {%- if page.author %} · <span itemprop="author">{{ page.author }}</span>{% endif -%}
-      {%- for tag in page.tags %}{% assign tslug = tag | slugify %} · <a href="{{ '/tags/' | append: tslug | append: '/' | relative_url }}">{{ tag }}</a>{% endfor -%}
+      {%- for tag in page.tags %}{% unless tag contains '/' %}{% assign tslug = tag | slugify %} · <a href="{{ '/tags/' | append: tslug | append: '/' | relative_url }}">{{ tag }}</a>{% endunless %}{% endfor -%}
     </p>
   </header>
 

@@ -3,7 +3,7 @@ layout: post
 title: "Adventures In Text"
 date: 2024-06-23 18:43:00 +0000
 permalink: /adventures-in-text/
-tags: ["Games"]
+tags: ["Games", "form/blog-post", "blog/creativebyways"]
 excerpt: "This time I thought I’d share some stories about my exploration of the world of text (and later graphical) adventures. Not long after my family..."
 image: /media/posts/25/image-6.png
 share: true

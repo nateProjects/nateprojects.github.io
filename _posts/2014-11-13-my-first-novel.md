@@ -4,6 +4,7 @@ title: "My First Novel"
 date: 2014-11-13 12:00:00 +0000
 permalink: /my-first-novel/
 excerpt: "I first had the idea for this book in 2013, but didn’t consider it seriously until early the next year. This story was originally called..."
+tags: ["form/blog-post", "blog/creativebyways"]
 share: true
 ---
 

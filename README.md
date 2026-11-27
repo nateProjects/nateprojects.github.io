@@ -19,7 +19,7 @@ directly.
    ```markdown
    ---
    title: "Winter Update"
-   tags: [Games]
+   tags: [Games, form/blog-post, blog/creativebyways]
    share: true
    ---
 
@@ -46,7 +46,7 @@ directly.
 | Field | What it does |
 |---|---|
 | `share: true` | Lets Enveloppe publish the note. Without it the note stays private to the vault. |
-| `tags: [Games, Writing]` | Adds the post to tag pages. A new tag also needs a page in `tags/` (copy `tags/games.html` and change the names). |
+| `tags: [Games, Writing]` | Adds the post to tag pages. A new tag also needs a page in `tags/` (copy `tags/games.html` and change the names). Tags containing `/` (the vault's `form/blog-post`, `blog/creativebyways`) are hidden on the site. |
 | `image: /media/posts/winter-update/cover.png` | A cover image shown at the top of the post. |
 | `excerpt: "..."` | Custom preview text for the home page instead of the first paragraph. |
 | `date: 2026-12-01 18:30:00 +0000` | Exact publish time (otherwise taken from the file name). |

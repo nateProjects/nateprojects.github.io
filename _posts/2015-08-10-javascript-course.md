@@ -5,6 +5,7 @@ date: 2015-08-10 12:00:00 +0000
 permalink: /javascript-course/
 excerpt: "Since the age of fourteen I've been programming. It's never been my full time job, but I have been able to use the coding skills..."
 image: /media/posts/17/javascript.png
+tags: ["form/blog-post", "blog/creativebyways"]
 share: true
 ---
 
