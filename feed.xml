@@ -3,13 +3,180 @@
     <title>feed.rss</title>
     <link href="https://nateprojects.github.io/feed.xml" rel="self" />
     <link href="https://nateprojects.github.io" />
-    <updated>2024-01-23T20:39:24+00:00</updated>
+    <updated>2026-08-09T08:59:46+00:00</updated>
     <author>
         <name>Nate</name>
     </author>
     <id>https://nateprojects.github.io</id>
 
+
     <entry>
+        <title>Retro Text &amp; Video Games</title>
+        <author>
+            <name>Nate</name>
+        </author>
+        <link href="https://nateprojects.github.io/retro-text-video-games/"/>
+        <id>https://nateprojects.github.io/retro-text-video-games/</id>
+            <category term="Games"/>
+
+        <updated>2026-08-09T08:59:46+00:00</updated>
+            <summary>
+                <![CDATA[
+                    Over the last few months I’ve been playing with creating retro text games and porting games to retro game platforms. I was working on designing&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p class="wp-block-paragraph">Over the last few months I’ve been playing with creating retro text games and porting games to retro game platforms. I was working on designing a retro-style incremental game, but wasn’t sure about how to implement it, so started looking at the code of similar games, and that led me to being diverted by a couple of other projects …</p><p class="wp-block-paragraph">The first project I worked on was porting the classic clicker game A Dark Room to the ZX Spectrum 48k. I would have loved to have played this back in the 80s on my first home micro-computer, although it took the sacrifice of some of the original features to get it to fit into the 48k memory of the original machine, especially when writing it in Boriel Basic.</p><figure class="wp-block-image size-large"><img loading="lazy" src="https://nateprojects.github.io/media/posts/29/dark-room-rs9b56.png" alt=""></figure><p class="wp-block-paragraph">You can play the original here &#8211; <a href="https://adarkroom.doublespeakgames.com/">https://adarkroom.doublespeakgames.com/</a><br>&amp; my code for the 8-bit version is here &#8211; <a href="https://github.com/nateProjects/adarkroom-zx">https://github.com/nateProjects/adarkroom-zx</a></p><p class="wp-block-paragraph">This week I finished creating a version for the newer ZX Spectrum Next which includes almost all of the elements of the original game &#8211; which you’d expect being 7 times the size and on a machine ten times faster (still a fraction of a modern computer). I created this version in C code, and have only had the chance to play on the Zesarux emulator, but am eagerly awaiting the delivery of a Next in the next few months.</p><figure class="wp-block-image size-large"><img loading="lazy" src="https://nateprojects.github.io/media/posts/29/04-village-workers.png" alt=""></figure><p class="wp-block-paragraph">The game can be downloaded from here &#8211; <a href="https://nateprojects.itch.io/a-darkish-room">https://nateprojects.itch.io/a-darkish-room</a></p><p class="wp-block-paragraph">In the middle of these two projects I returned to another one, Bunker Blues. A text adventure / interactive fiction game I’d mostly created for a game jam competition, but didn’t quite finish. Then recently I met someone who shared my interest in these kinds of games on early home computer platforms and discovered he’d written this kind of game engine and was looking for a game to shows its features. So I dusted off my old code and worked on getting it to the point that the game could be completed.</p><figure class="wp-block-image size-large"><img loading="lazy" src="https://nateprojects.github.io/media/posts/29/screenshot-2026-08-09-at-09.52.50.png" alt=""></figure><p class="wp-block-paragraph">Play TinyInform (complete) version &#8211; <a href="https://639zjqs5.play.borogove.io/">https://639zjqs5.play.borogove.io/</a><br>Code &#8211; <a href="https://github.com/nateProjects/bunkerBlues/">https://github.com/nateProjects/bunkerBlues/</a><br>Play TinyZ engine (beta) version &#8211; <a href="https://v36wpwq7.play.borogove.io/">https://v36wpwq7.play.borogove.io/</a><br>Code &#8211; <a href="https://github.com/etherton/tinyz/blob/main/bunkerblues.tz">https://github.com/etherton/tinyz/blob/main/bunkerblues.tz</a></p><p class="wp-block-paragraph">I also created a Pico-8 princess game demo for a book &#8211;<br><a href="https://nateprojects.itch.io/faking-fairytales?secret=ERupoOnsAmLNqZceAAUTHGG6XJg">https://nateprojects.itch.io/faking-fairytales?secret=ERupoOnsAmLNqZceAAUTHGG6XJg</a></p><figure class="wp-block-image size-large"><img loading="lazy" src="https://nateprojects.github.io/media/posts/29/screenshot-2026-08-09-at-09.54.33.png" alt=""></figure><p class="wp-block-paragraph">&amp; I’ve developed by own PicoJS game engine to the point it can now play games (I ported my own PicoDiver game as an example) &#8211;</p><figure class="wp-block-image size-large"><img loading="lazy" src="https://nateprojects.github.io/media/posts/29/screenshot-2026-08-09-at-09.55.37.png" alt=""></figure><p class="wp-block-paragraph"><a href="https://github.com/nateProjects/PicoJS">https://github.com/nateProjects/PicoJS</a></p><p class="wp-block-paragraph">I have another video game and a board game in the works, including a Kickstarter planned for the latter that may have to wait til next year, but need to take a break to get back to finishing revising a couple novellas I’ve written, at least one of which I want to get out this year.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>2025-26 Update</title>
+        <author>
+            <name>Nate</name>
+        </author>
+        <link href="https://nateprojects.github.io/2025-26-update/"/>
+        <id>https://nateprojects.github.io/2025-26-update/</id>
+            <category term="Games"/>
+            <category term="Writing"/>
+
+        <updated>2026-05-15T07:59:07+00:00</updated>
+            <summary>
+                <![CDATA[
+                    It’s been a long time since I’ve updated this blog and I’m long overdue sharing what I’ve been working on. I’ve been creating and prototypes&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p class="wp-block-paragraph">It’s been a long time since I’ve updated this blog and I’m long overdue sharing what I’ve been working on. I’ve been creating and prototypes a lot of games:</p><p class="wp-block-paragraph"><strong><a href="https://rpgkxd9p.play.borogove.io/">Choose Your Own Utopia</a></strong> is a game in which you get the chance to start humanity over and get it right this time (hopefully). </p><figure class="wp-block-image size-large"><img loading="lazy" src="https://nateprojects.github.io/media/posts/28/image.png" alt=""></figure><p class="wp-block-paragraph"><strong><a href="https://4wkhggkk.play.borogove.io/">Resist The Ring</a></strong> ask you what you would do if tempted by the one ring and what Lord Of The Rings character that means you are most like. </p><figure class="wp-block-image size-large"><img loading="lazy" src="https://nateprojects.github.io/media/posts/28/image-1.png" alt=""></figure><p class="wp-block-paragraph">On the subject of Utopias I hosted a panel on the subject of <a href="https://www.youtube.com/live/FXzlTavurAk?si=cSNSa-CLMxzUEntV&amp;t=6592"><strong>Utopias in Science Fiction &amp; Fantasy</strong></a> at BristolCon. Along that theme I&#8217;ve recently since given a talk on <a href="https://www.brh.org.uk/site/events/utopian-bristol-visions-of-our-city-from-the-middle-ages-to-the-far-future/"><strong>Bristol Utopias</strong></a> at the Bristol Radical History Society (video yet to come).</p><p class="wp-block-paragraph">I also published a political book &#8211; <a href="https://www.lulu.com/shop/nate-taylor/those-damned-socialists/paperback/product-kvwq5wd.html"><strong>Those Damned Socialists</strong></a> &#8211; looking at famous Socialists who were famous for something besides their politics (making an exception for Gandhi &amp; Martin Luther King).</p><figure class="wp-block-image size-large"><img loading="lazy" src="https://nateprojects.github.io/media/posts/28/image-2.png" alt=""></figure><p class="wp-block-paragraph">And in my spare time wrote the pilot episode and series bible for a television show, <strong>Heavy</strong>, about a diabetic overweight balding unemployed superhero, mainly for the fun of it, but I wouldn’t say no to someone producing it!</p><p class="wp-block-paragraph">I still enjoy playing with video game ideas and I’ve updated my <a href="https://github.com/nateProjects/js-print.at"><strong>JSPrint.At</strong></a> ZX Spectrum BASIC library enough that it can now play simple games &amp; I updated my <a href="https://github.com/nateProjects/Pico-8-Cookbook"><strong>Pico-8 Game Cookbook</strong></a> for those wanting to develop games for that platform.</p><p class="wp-block-paragraph">I still create apps too, some of which related to my interest in publishing: <a href="https://github.com/AnarDocs/Zine2Screen"><strong>Zine2Screen</strong></a> &amp; <a href="https://github.com/nateProjects/bookMaker"><strong>bookMaker</strong></a>. I’ve also developed system software like <a href="https://github.com/nateProjects/MacDeDup"><strong>MacDeDup</strong></a>, which saves space on your Mac harddrive, and updated some of my other code too &#8211; <a href="https://github.com/nateProjects/yt2m4b"><strong>yt2m4b</strong></a> &amp; <a href="https://github.com/nateProjects/memeMaker"><strong>memeMaker</strong></a>. When it came to MacDeDup I needed some help from Claude Code, which I have some mixed feelings about, but I didn’t know the Rust language well enough to achieve the speediness I needed.</p><p class="wp-block-paragraph">This year I expect to self-publish some a science fiction novella and try my hand at a Kickstarter campaign for a board game &#8211; wish me luck!</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>2021 &amp; 2022 Projects</title>
+        <author>
+            <name>Nate</name>
+        </author>
+        <link href="https://nateprojects.github.io/2021-2022-projects/"/>
+        <id>https://nateprojects.github.io/2021-2022-projects/</id>
+            <category term="Uncategorized"/>
+
+        <updated>2024-07-06T13:15:33+00:00</updated>
+            <summary>
+                <![CDATA[
+                    2022 2022 was a busier year for life than projects. I became Mr Taylor-Gray thanks to my lovely wife Jen. She inspires me with her&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <h2 class="wp-block-heading">2022</h2><p class="wp-block-paragraph">2022 was a busier year for life than projects. I became Mr Taylor-Gray thanks to my lovely wife Jen. She inspires me with her kindness and her creativity, and I&#8217;m lucky to be the proofreader for her books, let alone her husband.</p><p class="wp-block-paragraph">I visited four other countries (France, America, Jordan &amp; Portugal), one of those times to see family. It had been too long since I&#8217;d been back to where I used to live, and it had changed, but maybe not as much as me.</p><p class="wp-block-paragraph">Project-wise I edited a couple books. The first of these was a political compilation, a collection of talks and articles written by famous socialists such as Einstein. However, the publisher who held the rights for his article said they were planning <a href="https://monthlyreview.org/2024/05/01/einsteins-why-socialism-and-monthly-review/">a similar project</a> already.</p><p class="wp-block-paragraph">My second project I edited was a long form poem by Heathcoate Williams titled &#8216;<a href="https://pmpress.org.uk/product/the-anarchist-jesus/"><strong>The Anarchist Jesus</strong></a>&#8216;. He had been working on it for a number of years, but never quite finished it, and it remained unpublished. Fortunately there was an audio recording, which I transcribed, adding some context, and I was able to find a local publisher for it.</p><div class="wp-block-image">
+<figure class="aligncenter size-large is-resized"><img loading="lazy" src="https://nateprojects.github.io/media/posts/27/image.png" alt=""></figure>
+</div><p class="wp-block-paragraph">Despite not being religious I was also involved with researching and giving a talk a symposium focused on a particular religious group&#8217;s history, gave a couple interviews, and <a href="https://drive.google.com/file/d/1nUUh1j6Wosv2W5e2t2_T6Wheig5xCSb7/view?usp=share_link">wrote <strong>an article on the subject</strong></a>.</p><p class="wp-block-paragraph">I built my first <a href="https://github.com/nateProjects/LitClockPaPiRus">literary eInk clock</a> as a gift idea, although as someone else was fundraising for their very similar version I didn&#8217;t consider producing more.</p><h2 class="wp-block-heading">2021</h2><p class="wp-block-paragraph">2021 was a the year the Covid epidemic ended and the year I actually got around to catching it, seriously enough to go to hospital at one point. It was great to be able to meet people again, and at the first event I went to I met my wife to be.</p><p class="wp-block-paragraph">It was the year I started I started to take my projects more seriously, while still having more fun with them. I was having new fun in life too &#8211; visiting Greece, which was actually the only foreign language country I&#8217;d visited since my teens.</p><p class="wp-block-paragraph"><strong><a href="https://www.amazon.co.uk/Gamebook-Zine-3-Simon-Palmer-ebook/dp/B09C8KSH9D/ref=sr_1_3?crid=21OAZXHL8FTO3&amp;dib=eyJ2IjoiMSJ9.jDdhLSkrC-e_JKRV44pMzS7m7qMxaU10Xsd3dtyGcl3GjHj071QN20LucGBJIEps.pga1C3BlIb4rB4xy_f1cZkmHyxw7oQgqPT4fBwbplto&amp;dib_tag=se&amp;keywords=gamebook+zine&amp;qid=1720270998&amp;s=books&amp;sprefix=gamebook+zine%2Cstripbooks%2C69&amp;sr=1-3">I Butterfly</a></strong>: I had a short choose-your-own-adventure / style story printed in a game book magazine, which was inspired by a <a href="https://github.com/nateProjects/twin-ludum-dare-32">previous game jam entry</a> I&#8217;d made a few years earlier. </p><div class="wp-block-image">
+<figure class="aligncenter size-large is-resized"><img loading="lazy" src="https://nateprojects.github.io/media/posts/27/image-1.png" alt=""></figure>
+</div><p class="wp-block-paragraph">I also worked on several game prototypes, including a Wordle style Clue like game, and then I discovered <a href="https://murdle.com">Murdle</a> which is very similar, and I made a working <a href="https://en.wikipedia.org/wiki/Atic_Atac">Atic Atac</a> remake.</p><div class="wp-block-image">
+<figure class="aligncenter size-large is-resized"><img loading="lazy" src="https://nateprojects.github.io/media/posts/27/image-2.png" alt=""><figcaption class="wp-element-caption">My version wasn&#8217;t as pretty as this!</figcaption></figure>
+</div><p class="wp-block-paragraph">That just about catches up with some of the projects I worked on I haven&#8217;t covered before, apart from a podcast in 2020 that was sadly never released.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>2023 Projects</title>
+        <author>
+            <name>Nate</name>
+        </author>
+        <link href="https://nateprojects.github.io/2023-projects/"/>
+        <id>https://nateprojects.github.io/2023-projects/</id>
+            <category term="Games"/>
+
+        <updated>2024-06-28T15:50:55+00:00</updated>
+            <summary>
+                <![CDATA[
+                    Before I get to 2023, I forgot to mention another couple of things that I’ve worked on this (2024) year: I entered a Channel 4&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p class="wp-block-paragraph">Before I get to 2023, I forgot to mention another couple of things that I&#8217;ve worked on this (2024) year:</p><p class="wp-block-paragraph">I entered a Channel 4 mentorship programme with my script, The Cult Next Door, about a father and daughter who move into a cul-de-sac full of unusual religious neighbours, but wasn&#8217;t accepted, and found out I wasn&#8217;t accepted by the BBC for their script opportunity either. But I&#8217;ve entered the Big Finish Doctor Who Competition again, with a more personal story set in a similar scenario to my 2016 Mysterious Market unpublished novella, and I feel good about my chances.</p><p class="wp-block-paragraph">I recently released <a href="https://github.com/nateProjects/bookMake">a new publishing system called bookMaker</a> which I&#8217;m using for a couple of my projects. I&#8217;ve also shared other code I&#8217;ve worked on this year, such a script which turns <a href="https://github.com/nateProjects/yt2m4b">Youtube Videos in an Audiobook</a></p><p class="wp-block-paragraph">2023 was a busy year for projects and life, which included creating &#8211;</p><p class="wp-block-paragraph"><strong>Heavy</strong> &#8211; A TV pilot script about a recently divorced, overweight, middle-aged, unemployed diabetic man who gains superpowers from a failed medical test, and the young person who went through something similar who becomes his mentor in the fight against a local land developer trying to gentrify his neighbourhood at any cost. He hopes to rekindle a romance with a girl he went to school with who discovers his powers, as well as gain the respect of his young son who thinks he is a loser.</p><p class="wp-block-paragraph"><strong>Bureaucracy</strong> &#8211; A film script I&#8217;ve been working on with a good friend, which is a reimagining of Douglas Adam&#8217;s game story, in which a man goes to extreme lengths to fix a small problem which ends up with him helping save a part of the world.&nbsp;</p><div class="wp-block-image">
+<figure class="aligncenter is-resized"><img loading="lazy" src="https://nateprojects.github.io/media/posts/26/image-1.png" alt=""></figure>
+</div><p class="wp-block-paragraph"><a href="https://justutopias.com/fictional-utopian-languages-part-i-utopian-houyhnhnm/">Utopian Languages</a> &#8211; A Series of 6 articles on idealistic languages in fiction, which was shared online by the Just Utopias blog.</p><p class="wp-block-paragraph"><a href="https://peacefulrevolutionary.substack.com/p/who-will-do-the-dirty-jobs-after">The Plumbing Problem</a> &#8211; The first article series for <a href="https://peacefulrevolutionary.substack.com/">my new blog</a> &#8211;&nbsp; which I turned into a printed zine about Plumbers after the revolution</p><div class="wp-block-image">
+<figure class="aligncenter is-resized"><img loading="lazy" src="https://nateprojects.github.io/media/posts/26/image-2.jpg" alt=""></figure>
+</div><p class="wp-block-paragraph"><strong>Bunker Blues</strong> &#8211; I still play around with game ideas, and almost completed interactive fiction text adventure, but came up with a better idea &#8211; Escape The Mall (which I mentioned in my last blog post).</p><div class="wp-block-image">
+<figure class="aligncenter is-resized"><img loading="lazy" src="https://nateprojects.github.io/media/posts/26/image-3.png" alt=""></figure>
+</div><p class="wp-block-paragraph">I also made a new <a href="https://github.com/nateProjects/InkLitClock"><strong>Literary Clock</strong></a> &#8211; this time smaller, with a printed case and a colour screen.</p><div class="wp-block-image">
+<figure class="aligncenter is-resized"><img loading="lazy" src="https://nateprojects.github.io/media/posts/26/image-4.png" alt=""></figure>
+</div><p class="wp-block-paragraph"></p><p class="wp-block-paragraph">Lastly, <strong>Missives &amp; Memories</strong>, was another project I co-created: an epistolary love story novella titled, in which two people exchanged letters across time as pen pals, falling in love across a dozen letters. With one character trapped in the past and the other being the only one who could save them. It was the test for a couples role playing letter writing game. It involved creating <a href="https://stelmosentinel.wordpress.com/">a fake newspaper</a> to give the story some background, and letter the writer in the future know of past events.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Adventures In Text</title>
+        <author>
+            <name>Nate</name>
+        </author>
+        <link href="https://nateprojects.github.io/adventures-in-text/"/>
+        <id>https://nateprojects.github.io/adventures-in-text/</id>
+            <category term="Games"/>
+
+        <updated>2024-06-23T18:44:40+00:00</updated>
+            <summary>
+                <![CDATA[
+                    This time I thought I’d share some stories about my exploration of the world of text (and later graphical) adventures. Not long after my family&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p class="wp-block-paragraph">This time I thought I’d share some stories about my exploration of the world of text (and later graphical) adventures.</p><p class="wp-block-paragraph">Not long after my family moved to Lethbridge, Alberta I’d won a competition following clues around the library that summer, and the prize was getting some&nbsp;<a href="https://www.cyoa.com/">Choose Your Own Adventure</a>&nbsp;books before they were released publicly. I read those books so many times, and revelled in trying every choice and getting to every possible ending.</p><p class="wp-block-paragraph">I remember the first time my friend spoke about <a href="https://dnd.wizards.com/">Dungeons and Dragons</a> with me. I thought it was the most magical idea. I already had an active imagination, but the concept of sharing it with others who shared theirs in an imaginary world sounded amazing. I also loved other roleplaying systems such as <a href="https://tolkiengateway.net/wiki/Middle-earth_Role_Playing">Middle-Earth</a>, <a href="https://www.chaosium.com/call-of-cthulhu-rpg/">Call Of Cthulhu</a>, and <a href="https://www.mongoosepublishing.com/collections/paranoia">Paranoia</a>, and created many of my own campaigns which I’d play with friends. Looking back our adventures probably seemed corny and silly, but it let me know that it was okay to imagine and have fun with it, which is probably what still keeps me writing, coding and playing games today.</p><p class="wp-block-paragraph">When I came to England my friend Mark introduced me to the <a href="https://www.nme.com/features/gaming-features/zx-spectrum-at-40-a-look-back-3162913">ZX Spectrum</a> and <a href="https://professionalmoron.com/2020/07/25/history-of-interactive-fiction-games/">text adventures</a>: games in which your surroundings were described and you typed in what you wanted your character to do. These games were once as popular as graphical ones, believe it or not, and allowed me to explore past and future worlds through my rubber computer keyboard and text on my little-black and white TV. I even spent a summer writing one of my own, planning, mapping, writing, coding, and testing, until it was almost done. But my mum got fed up of all my paperwork and backup cassettes and threw it all away not long before I was about to send it to a publisher.</p><figure class="wp-block-image size-large is-resized"><img loading="lazy" src="https://nateprojects.github.io/media/posts/25/image-7.png" alt=""></figure><p class="wp-block-paragraph">It wasn’t long after this that I discovered Play-By-Mail games. One of these had been in the news for luring young kids into (pretending to) deal in drugs, called&nbsp;<a href="https://www.kjcgames.com/crime/index.php">It’s A Crime</a>. From there I went on to play a game called&nbsp;<a href="http://www.worldofquest.co.uk/what-is-quest.html">Quest</a>, in which your adventurers fought monsters, and searched for treasures. that led to me and Mark creating our own zine dedicated to it (mentioned last time).</p><p class="wp-block-paragraph">Over time text adventures gave way to graphical ones, thanks to&nbsp;<a href="https://lemelson.mit.edu/resources/roberta-williams">Roberta Williams</a>&nbsp;who invented the first one. This led me to games like Day Of The Tentacle, Grim Fandango, Syberia, and even Freddi Fish.</p><p class="wp-block-paragraph">I still play around with adventure game ideas, and have made a few prototypes, including an audio one which is<a href="https://nateprojects.itch.io/unexpected-visitor">&nbsp;a crossover between Les Miserables and War Of The Worlds</a>. As mentioned last time I even got a little one of my own published in a magazine.</p><figure class="wp-block-image size-large is-resized"><a href="https://nateprojects.itch.io/unexpected-visitor"><img loading="lazy" src="https://nateprojects.github.io/media/posts/25/image-8.png" alt=""></a></figure><p class="wp-block-paragraph">These sorts of adventures came back into the public imagination with Netflix putting out an interactive adventure by the maker of Black Mirror which is set in the 8-bit computing world of my youth called&nbsp;<a href="https://www.netflix.com/title/80988062">Bandersnatch</a>.</p><p class="wp-block-paragraph">Now I’m working on a film adaptation of a text adventure, <a href="https://www.filfre.net/2015/08/bureaucracy/">Bureaucracy</a>, by Douglas Adams, since I had the good luck of meeting and becoming friends with an expert on the author and his works, who is co-authoring it with me.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>2024 So Far</title>
+        <author>
+            <name>Nate</name>
+        </author>
+        <link href="https://nateprojects.github.io/2024-so-far/"/>
+        <id>https://nateprojects.github.io/2024-so-far/</id>
+            <category term="Games"/>
+
+        <updated>2024-06-19T16:18:26+00:00</updated>
+            <summary>
+                <![CDATA[
+                    It’s been three years since I last blogged at CreativeByWays about the projects I’ve been working on. I didn’t think anyone visited the blog until&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p class="wp-block-paragraph">It&#8217;s been three years since I last blogged at CreativeByWays about the projects I&#8217;ve been working on. I didn&#8217;t think anyone visited the blog until an old friend mentioned it recently, so I thought I&#8217;d do a catch up, starting with this year so far.</p><p class="wp-block-paragraph">This year I set out to write two books:</p><div class="wp-block-image">
+<figure class="aligncenter"><img loading="lazy" src="https://nateprojects.github.io/media/posts/24/image-1.jpg" alt=""></figure>
+</div><p class="wp-block-paragraph"><strong>Piratopia</strong> &#8211; A novel about a pirate utopia in Madagascar called Libertatia. Although I have done a great deal of research on this over a couple years, and have plotted it all out, and have written the first few chapters, I have postponed it for now because of &#8230;</p><p class="wp-block-paragraph"><strong>5 Years To Save The World</strong> &#8211; A novella outlining my plan to &#8230; do what the title says, which is about 2/3rds finished, and I&#8217;m rushing to finish the rest of it in the next 30 days (as I have a <a href="https://climateclock.world/">firm deadline</a>)</p><p class="wp-block-paragraph">But along the way &#8211; while I should have been working on these projects &#8211; I&#8217;ve also been side-tracked by completing a few other projects:</p><ul class="wp-block-list">
+<li>A &#8216;<strong>Happily Ever After</strong>&#8216; Choose Your Own Adventure, a novelette that I may release an on-demand personalised version of.</li>
+</ul><ul class="wp-block-list">
+<li>A <strong>Romantic Postcards Game</strong>, a quicker, more to the point version of my Missives couples romantic RPG letter writing game. </li>
+</ul><div class="wp-block-image">
+<figure class="aligncenter is-resized"><img loading="lazy" src="https://nateprojects.github.io/media/posts/24/image-2.jpg" alt=""></figure>
+</div><p class="wp-block-paragraph">&amp; A podcast series &#8211; ‘<strong>What&#8217;s In A Word</strong>’ &#8211; which I&#8217;ve scripted five episodes for (but plan to get back to recording when I finish some other projects).</p><p class="wp-block-paragraph">This isn&#8217;t to mention some smaller projects that are almost complete &#8211;</p><ul class="wp-block-list">
+<li><strong>Questions To Fall In Love To</strong> &#8211; a personalised romance workbook. Coming to an Etsy near you!</li>
+</ul><ul class="wp-block-list">
+<li><strong>BookMaker</strong> &#8211; an app which automatically turns files into publisher ready novels.</li>
+</ul><p class="wp-block-paragraph">Then there is the work I&#8217;ve begun on the <a href="https://anarwiki.org/">Anarchist Wiki</a>.</p><div class="wp-block-image">
+<figure class="aligncenter is-resized"><img loading="lazy" src="https://nateprojects.github.io/media/posts/24/image-3.png" alt=""></figure>
+</div><p class="wp-block-paragraph"><a href="https://anarwiki.org"></a>And there are some other projects that are about 30-60% complete, but I&#8217;m not sure if I&#8217;ll continue with &#8211;</p><ul class="wp-block-list">
+<li>A film script titled <strong>AiMe</strong> about a malevolent Ai therapist.</li>
+</ul><ul class="wp-block-list">
+<li>A game called ‘<strong>Escape The Mall</strong>’ about a post-apocalyptic dystopia. It is all planned out as a text adventure, but then I thought about turning it into a Point-And-Click game.</li>
+</ul><div class="wp-block-image">
+<figure class="aligncenter is-resized"><img loading="lazy" src="https://nateprojects.github.io/media/posts/24/image-4.png" alt=""></figure>
+</div><p class="wp-block-paragraph">I&#8217;ve also been distracted writing articles, such as my <a href="https://peacefulrevolutionary.substack.com/p/star-wars-radical-origins">six part article series</a> / zine on Star Wars Andor. And I&#8217;ve had <a href="https://peacefulrevolutionary.substack.com/p/a-guide-for-prospective-tea-monks">my first article</a> (inspired by Becky Chambers Monk &amp; Robot series) go viral.&nbsp;</p><div class="wp-block-image">
+<figure class="aligncenter is-resized"><img loading="lazy" src="https://nateprojects.github.io/media/posts/24/image-5.png" alt=""></figure>
+</div><p class="wp-block-paragraph"><a href="https://peacefulrevolutionary.substack.com/p/a-guide-for-prospective-tea-monks"></a>In between I’ve been working on little coding projects too, such as <a href="https://github.com/nateProjects/webCharts">this one</a> which creates a Polar Grid chart:</p><div class="wp-block-image">
+<figure class="aligncenter is-resized"><img loading="lazy" src="https://nateprojects.github.io/media/posts/24/image-6.jpg" alt=""></figure>
+</div><p class="wp-block-paragraph"><a href="https://github.com/nateProjects/webCharts"></a>Or <a href="https://github.com/nateProjects/twish">Twish</a> and <a href="https://github.com/nateProjects/TweeTools">Twee Tools</a> related to gaming, and a new version of my <a href="https://github.com/nateProjects/InkLitClock">eInk Literary Clock</a>.</p><p class="wp-block-paragraph">Hopefully I&#8217;ll be getting back to some projects I began work on last year that still need to be finished, especially some I&#8217;d like to release before Christmas. Watch this space!</p><div class="wp-block-image">
+<figure class="aligncenter is-resized"><img loading="lazy" src="https://nateprojects.github.io/media/posts/24/image-7.png" alt=""></figure>
+</div><p class="wp-block-paragraph"></p>
+            ]]>
+        </content>
+    </entry><entry>
         <title>Finished &amp; Unfinished Projects</title>
         <author>
             <name>Nate</name>
@@ -304,196 +471,6 @@ and enjoy cycling.</p>
 <p style="text-align:center;"><a href="https://www.linkedin.com/in/nate-taylor/">LinkedIn</a></p>
 
 
-
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>PicoDiver</title>
-        <author>
-            <name>Nate</name>
-        </author>
-        <link href="https://nateprojects.github.io/picodiver/"/>
-        <id>https://nateprojects.github.io/picodiver/</id>
-            <category term="Uncategorized"/>
-
-        <updated>2024-01-23T20:39:23+00:00</updated>
-            <summary>
-                <![CDATA[
-                    I coded a demake of the secret "Booty" easter-egg game, originally created by John F. Cain for the ZX Spectrum in 1984, and recreated by&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <p>I coded a demake of the secret "Booty" easter-egg game, originally created by John F. Cain for the ZX Spectrum in 1984, and recreated by me for the Pico-8.</p>
-<p>“You play again as Jim the Cabin Boy, but your mission this time is to dive under the pirate ships floating above you, collecting 20 goldfish before your oxygen runs out. Luckily, you can get up to the surface to get some more air, and you can't actually die in this mini-game, but colliding with the fishes and other underwater lifeforms will make you lose all your goldfish.”</p>
-<p style="text-align:center;">It is playable here:</p>
-<figure class="alignnone size-full wp-image-88"><a href="https://nate2squared.itch.io/" target="_blank" rel="noopener"><img loading="lazy"  src="https://nateprojects.github.io/media/posts/21/picodiver_screen2.png" alt="picodiver_screen2" width="384" height="384"  sizes="(min-width: 920px) 703px, (min-width: 700px) calc(82vw - 35px), calc(100vw - 81px)" srcset="https://nateprojects.github.io/media/posts/21/responsive/picodiver_screen2-xs.png 300w ,https://nateprojects.github.io/media/posts/21/responsive/picodiver_screen2-sm.png 480w ,https://nateprojects.github.io/media/posts/21/responsive/picodiver_screen2-md.png 768w ,https://nateprojects.github.io/media/posts/21/responsive/picodiver_screen2-lg.png 1024w"></figure></a></p>
-<p style="text-align:center;">Or here:</p>
-<figure class="alignnone size-full wp-image-89"><a href="https://www.lexaloffle.com/bbs/?tid=31339" target="_blank" rel="noopener"><img loading="lazy"  src="https://nateprojects.github.io/media/posts/21/picodiver_screen.png" alt="picodiver_screen" width="384" height="384"  sizes="(min-width: 920px) 703px, (min-width: 700px) calc(82vw - 35px), calc(100vw - 81px)" srcset="https://nateprojects.github.io/media/posts/21/responsive/picodiver_screen-xs.png 300w ,https://nateprojects.github.io/media/posts/21/responsive/picodiver_screen-sm.png 480w ,https://nateprojects.github.io/media/posts/21/responsive/picodiver_screen-md.png 768w ,https://nateprojects.github.io/media/posts/21/responsive/picodiver_screen-lg.png 1024w"></figure></a></p>
-<p style="text-align:center;">And the source code is on <a href="https://github.com/nate2squared/PicoDiver" target="_blank" rel="noopener">Github</a></p>
-
-
-
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Pristine</title>
-        <author>
-            <name>Nate</name>
-        </author>
-        <link href="https://nateprojects.github.io/pristine-2/"/>
-        <id>https://nateprojects.github.io/pristine-2/</id>
-        <media:content url="https://nateprojects.github.io/media/posts/20/boeing-factory-camoflage-synthetic-streeet1.jpg" medium="image" />
-            <category term="Uncategorized"/>
-
-        <updated>2024-01-23T20:39:23+00:00</updated>
-            <summary>
-                <![CDATA[
-                        <img src="https://nateprojects.github.io/media/posts/20/boeing-factory-camoflage-synthetic-streeet1.jpg" alt="" />
-                    Although I still have a some revising to do, I uploaded the first three chapters of my latest novel, Pristine. It is the story of&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://nateprojects.github.io/media/posts/20/boeing-factory-camoflage-synthetic-streeet1.jpg" class="type:primaryImage" alt="" /></p>
-                <p>Although I still have a some revising to do, I uploaded the first three chapters of my latest novel, Pristine. It is the story of a young woman who lives in a world in which reputation is everything, and she has carefully crafted a Pristine level of social credit her whole life, only to suddenly lose it.</p>
-<figure class="alignnone size-full wp-image-150"><a href="https://www.wattpad.com/story/141235921-pristine/parts" target="_blank" rel="noopener noreferrer"><img loading="lazy"  src="https://nateprojects.github.io/media/posts/20/boeing-factory-camoflage-synthetic-streeet1.jpg" alt="Pristine" width="350" height="394" sizes="(min-width: 920px) 703px, (min-width: 700px) calc(82vw - 35px), calc(100vw - 81px)" srcset="https://nateprojects.github.io/media/posts/20/responsive/boeing-factory-camoflage-synthetic-streeet1-xs.jpg 300w ,https://nateprojects.github.io/media/posts/20/responsive/boeing-factory-camoflage-synthetic-streeet1-sm.jpg 480w ,https://nateprojects.github.io/media/posts/20/responsive/boeing-factory-camoflage-synthetic-streeet1-md.jpg 768w ,https://nateprojects.github.io/media/posts/20/responsive/boeing-factory-camoflage-synthetic-streeet1-lg.jpg 1024w"></figure></a></p>
-
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Creative Resume</title>
-        <author>
-            <name>Nate</name>
-        </author>
-        <link href="https://nateprojects.github.io/creative-resume/"/>
-        <id>https://nateprojects.github.io/creative-resume/</id>
-
-        <updated>2024-01-23T20:39:23+00:00</updated>
-            <summary>
-                <![CDATA[
-                    Game Design Unexpected Visitor Les Miserables meets War Of the Worlds - A text / audio interactive fiction adventure > Play the Demo | >&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <h2 style="text-align:center;">Game Design</h2>
-<h3 style="text-align:left;">Unexpected Visitor</h3>
-<blockquote><em>Les Miserables meets War Of the Worlds - A text / audio interactive fiction adventure
-> <a href="https://nateprojects.itch.io/unexpected-visitor">Play the Demo</a> | > <a href="https://drive.google.com/open?id=1oN0a5amKvPHvVOLdTp7H1uG_cgDnshkb">Read the Design Document</a></p>
-<p><a href="https://itch.io/jam/bring-out-your-dead/rate/72363"><strong>Kulhwch</strong></a> - A rhyming text game demo
-</em></blockquote>
-<h3>Race To Til Thorin <em>(Boardgame)</em></h3>
-<blockquote><em>A 2-4 player quest-based fantasy boardgame, in which the board changes every game
-> <a href="https://drive.google.com/open?id=0B7-XgJLB0Xz_V1hsUXF0YWMxVVU">Rulebook</a> | > <a href="https://boardgamegeek.com/boardgame/154554/race-til-thorin">BoardGameGeek</a></em></blockquote>
-<h3><em>Video Game Demakes</em></h3>
-<blockquote><em>Remakes of 8-bit games using more restrictive constraints than the originals</em>
-<a href="https://nateprojects.itch.io/bootyful-demake"><strong>Bootyful</strong></a> - My version of the old 80s pirate treasure game "Booty"
-<strong><a href="https://nateprojects.itch.io/picodiver">PicoDiver</a></strong> - A classic arcade style diving game</blockquote>
-<h2 style="text-align:center;">Writing</h2>
-<h3>Cotton Covered World</h3>
-<blockquote>An 90,000 word novel set in a apocalyptic near future
-> <a href="https://natescreations.wordpress.com/2014/11/13/my-first-novel/">Overview</a> | > <a href="https://www.wattpad.com/95184524-cotton-covered-world-chapter-1-brendon">Preview</a></p>
-<p><a href="https://natescreations.wordpress.com/2016/09/10/the-mysterious-traveling-market/"><strong>The Mysterious Traveling Market</strong></a> - A Doctor Who Fan Novella
-<a href="https://natescreations.wordpress.com/2018/03/08/pristine/"><strong>Pristine</strong></a> - A Young Adult novel set in a world where online reputation means everything</blockquote>
-<h2 style="text-align:center;">Technical</h2>
-<h3>PiWrite <em>(Linux Distribution For Writers)</em></h3>
-<blockquote>A Linux Distribution for Writers made for the Raspberry Pi
-> <a href="https://github.com/nateProjects/PiWrite">GitHub code / download</a></p>
-<p>For other technical skills see my <a href="https://natescreations.wordpress.com/resume/">Curriculum Vitae</a></blockquote>
-<h2 style="text-align:center;">Portfolio Links</h2>
-<blockquote><a href="https://nateprojects.itch.io/">Itch.Io</a></p>
-<p><a href="https://github.com/nateProjects/">Github</a></blockquote>
-</p>
-<hr />
-<p style="text-align:center;">Read excerpts from my books here:</p>
-</p>
-<figure>
-<p style="text-align:center;"><a href="https://www.wattpad.com/story/30508970-cotton-covered-world/parts" target="_blank" rel="noopener noreferrer"><img title="Cotton Covered World" src="https://nateprojects.github.io/media/posts/4/LCxNZP.png" alt="Cotton Covered World"  sizes="(min-width: 920px) 703px, (min-width: 700px) calc(82vw - 35px), calc(100vw - 81px)" srcset="https://nateprojects.github.io/media/posts/4/responsive/LCxNZP-xs.png 300w ,https://nateprojects.github.io/media/posts/4/responsive/LCxNZP-sm.png 480w ,https://nateprojects.github.io/media/posts/4/responsive/LCxNZP-md.png 768w ,https://nateprojects.github.io/media/posts/4/responsive/LCxNZP-lg.png 1024w"></a>  <a href="https://www.wattpad.com/story/141235921-pristine/parts" target="_blank" rel="noopener noreferrer"><img loading="lazy" title="Pristine" src="https://nateprojects.github.io/media/posts/4/bhFiWx.jpg" alt="Pristine"  sizes="(min-width: 920px) 703px, (min-width: 700px) calc(82vw - 35px), calc(100vw - 81px)" srcset="https://nateprojects.github.io/media/posts/4/responsive/bhFiWx-xs.jpg 300w ,https://nateprojects.github.io/media/posts/4/responsive/bhFiWx-sm.jpg 480w ,https://nateprojects.github.io/media/posts/4/responsive/bhFiWx-md.jpg 768w ,https://nateprojects.github.io/media/posts/4/responsive/bhFiWx-lg.jpg 1024w"></a>  <a href="https://www.wattpad.com/story/140098831-the-mysterious-traveling-market/parts" target="_blank" rel="noopener noreferrer"><img loading="lazy" title="The Mysterious Traveling Market" src="https://nateprojects.github.io/media/posts/4/niPhxD.jpg" alt="The Mysterious Traveling Market"  sizes="(min-width: 920px) 703px, (min-width: 700px) calc(82vw - 35px), calc(100vw - 81px)" srcset="https://nateprojects.github.io/media/posts/4/responsive/niPhxD-xs.jpg 300w ,https://nateprojects.github.io/media/posts/4/responsive/niPhxD-sm.jpg 480w ,https://nateprojects.github.io/media/posts/4/responsive/niPhxD-md.jpg 768w ,https://nateprojects.github.io/media/posts/4/responsive/niPhxD-lg.jpg 1024w"></a></p>
-</figure>
-<p style="text-align:center;">Play / learn about my games here:</p>
-<figure class="alignnone wp-image-89"><a href="https://nate2squared.itch.io/picodiver" target="_blank" rel="noopener noreferrer"><img  src="https://nateprojects.github.io/media/posts/4/picodiver_screen.png" alt="picodiver_screen" width="225" height="225"  sizes="(min-width: 920px) 703px, (min-width: 700px) calc(82vw - 35px), calc(100vw - 81px)" srcset="https://nateprojects.github.io/media/posts/4/responsive/picodiver_screen-xs.png 300w ,https://nateprojects.github.io/media/posts/4/responsive/picodiver_screen-sm.png 480w ,https://nateprojects.github.io/media/posts/4/responsive/picodiver_screen-md.png 768w ,https://nateprojects.github.io/media/posts/4/responsive/picodiver_screen-lg.png 1024w"></figure></a><a href="https://nate2squared.itch.io/bootyful-demake" target="_blank" rel="noopener noreferrer">  <figure class="alignnone size-full wp-image-68"><img loading="lazy"  src="https://nateprojects.github.io/media/posts/4/booty-demake.png" alt="Booty Demake" width="225" height="225"  sizes="(min-width: 920px) 703px, (min-width: 700px) calc(82vw - 35px), calc(100vw - 81px)" srcset="https://nateprojects.github.io/media/posts/4/responsive/booty-demake-xs.png 300w ,https://nateprojects.github.io/media/posts/4/responsive/booty-demake-sm.png 480w ,https://nateprojects.github.io/media/posts/4/responsive/booty-demake-md.png 768w ,https://nateprojects.github.io/media/posts/4/responsive/booty-demake-lg.png 1024w"></figure></a>
-<a href="https://nate2squared.itch.io/kulhwch" target="_blank" rel="noopener noreferrer"><figure class="alignnone size-full wp-image-57"><img  src="https://nateprojects.github.io/media/posts/4/kulhwch-small.jpg" alt="Kuhlwch" width="149" height="225"  sizes="(min-width: 920px) 703px, (min-width: 700px) calc(82vw - 35px), calc(100vw - 81px)" srcset="https://nateprojects.github.io/media/posts/4/responsive/kulhwch-small-xs.jpg 300w ,https://nateprojects.github.io/media/posts/4/responsive/kulhwch-small-sm.jpg 480w ,https://nateprojects.github.io/media/posts/4/responsive/kulhwch-small-md.jpg 768w ,https://nateprojects.github.io/media/posts/4/responsive/kulhwch-small-lg.jpg 1024w"></figure></a>  <a href="https://boardgamegeek.com/boardgame/154554/race-til-thorin" target="_blank" rel="noopener noreferrer"><figure class="alignnone size-full wp-image-70"><img loading="lazy"  src="https://nateprojects.github.io/media/posts/4/tilthorin.jpg" alt="tilthorin" width="201" height="225"  sizes="(min-width: 920px) 703px, (min-width: 700px) calc(82vw - 35px), calc(100vw - 81px)" srcset="https://nateprojects.github.io/media/posts/4/responsive/tilthorin-xs.jpg 300w ,https://nateprojects.github.io/media/posts/4/responsive/tilthorin-sm.jpg 480w ,https://nateprojects.github.io/media/posts/4/responsive/tilthorin-md.jpg 768w ,https://nateprojects.github.io/media/posts/4/responsive/tilthorin-lg.jpg 1024w"></figure></a></p>
-<p style="text-align:center;">Check out my code at <a href="https://github.com/nateProjects" target="_blank" rel="noopener noreferrer">GitHub</a> or projects at <a href="https://nateprojects.itch.io/" target="_blank" rel="noopener noreferrer">Itch.Io</a>.</p>
-
-
-
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Contact</title>
-        <author>
-            <name>Nate</name>
-        </author>
-        <link href="https://nateprojects.github.io/contact/"/>
-        <id>https://nateprojects.github.io/contact/</id>
-
-        <updated>2024-01-23T20:39:23+00:00</updated>
-            <summary>
-                <![CDATA[
-                    [contact-form][contact-field label="Name" type="name" required="1"/][contact-field label="Email" type="email" required="1"/][contact-field label="Website" type="url"/][contact-field label="Comment" type="textarea" required="1"/][/contact-form]
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <p>[contact-form][contact-field label="Name" type="name" required="1"/][contact-field label="Email" type="email" required="1"/][contact-field label="Website" type="url"/][contact-field label="Comment" type="textarea" required="1"/][/contact-form]</p>
-
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Who Competitions</title>
-        <author>
-            <name>Nate</name>
-        </author>
-        <link href="https://nateprojects.github.io/who-competitions/"/>
-        <id>https://nateprojects.github.io/who-competitions/</id>
-            <category term="Uncategorized"/>
-
-        <updated>2024-01-23T20:39:23+00:00</updated>
-            <summary>
-                <![CDATA[
-                    I wrote a little Doctor Who fan fiction in May for an online competition. Toward the end of June I entered a major competition to&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <p>I wrote <a href="https://www.mixital.co.uk/digitalmake/mnn49jwgst" target="_blank" rel="noopener">a little Doctor Who fan fiction</a> in May for an online competition.</p>
-<p>Toward the end of June I entered a <a href="https://www.bigfinish.com/news/v/the-paul-spragg-memorial-short-trip-competition" target="_blank" rel="noopener">major competition</a> to write a story for Doctor Who that would be produced as an audio episode (by Big Finnish who do official Who radio adventures) .</p>
-<p>It didn't win the competition, but I received a very encouraging response from the editor:</p>
-<p>"Thanks for writing in. We had hundreds of submissions again this year, and although I couldn't respond to them all, in a few cases I'd wanted to get in touch because even if the work didn't quite make the final shortlist, it was close. I really liked the idea of The Diary, drawing on a known Doctor Who object but spinning out a wonderfully human story. We had a lot of stories taking a new person's perspective on the Doctor's life and they were very rarely done as well as this. Best wishes and do keep on writing!"</p>
-<figure class="alignnone size-full wp-image-65"><img loading="lazy"  src="https://nateprojects.github.io/media/posts/19/500yeardiary.jpg" alt="500yeardiary" width="430" height="541"  sizes="(min-width: 920px) 703px, (min-width: 700px) calc(82vw - 35px), calc(100vw - 81px)" srcset="https://nateprojects.github.io/media/posts/19/responsive/500yeardiary-xs.jpg 300w ,https://nateprojects.github.io/media/posts/19/responsive/500yeardiary-sm.jpg 480w ,https://nateprojects.github.io/media/posts/19/responsive/500yeardiary-md.jpg 768w ,https://nateprojects.github.io/media/posts/19/responsive/500yeardiary-lg.jpg 1024w"></figure>
-
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Bootyful Demake</title>
-        <author>
-            <name>Nate</name>
-        </author>
-        <link href="https://nateprojects.github.io/bootyful-demake/"/>
-        <id>https://nateprojects.github.io/bootyful-demake/</id>
-            <category term="Uncategorized"/>
-
-        <updated>2024-01-23T20:39:23+00:00</updated>
-            <summary>
-                <![CDATA[
-                    Back in the mid-1980s I bought a ZX Spectrum computer game with my pocket money called Booty. I found playing the game to be both fun&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <p>Back in the mid-1980s I bought a <a href="https://en.wikipedia.org/wiki/ZX_Spectrum" target="_blank" rel="noopener">ZX Spectrum</a> computer game with my pocket money called <a href="https://en.wikipedia.org/wiki/Booty_(video_game)" target="_blank" rel="noopener">Booty</a>. I found playing the game to be both fun and infuriating.</p>
-<p>Fast forward to 2017 and I discovered the <a href="http://www.lexaloffle.com/pico-8.php" target="_blank" rel="noopener">Pico-8</a> virtual game console, which allowed me to go back in time and create the retro 8-bit video games I wanted to back when I was younger.</p>
-<p>While working on my own game design I realized it used some similar concepts to Booty, so decided to recreate one of it's levels as an experiment and got carried away until I'd almost replicated the whole game (with a few differences to make it more easily completable).</p>
-<figure class="alignnone size-full wp-image-32"><a href="https://nate2squared.itch.io/bootyful-demake" target="_blank" rel="noopener"><img loading="lazy"  src="https://nateprojects.github.io/media/posts/18/booty-demake-screenshot.png" alt="booty-demake-screenshot" width="384" height="384"  sizes="(min-width: 920px) 703px, (min-width: 700px) calc(82vw - 35px), calc(100vw - 81px)" srcset="https://nateprojects.github.io/media/posts/18/responsive/booty-demake-screenshot-xs.png 300w ,https://nateprojects.github.io/media/posts/18/responsive/booty-demake-screenshot-sm.png 480w ,https://nateprojects.github.io/media/posts/18/responsive/booty-demake-screenshot-md.png 768w ,https://nateprojects.github.io/media/posts/18/responsive/booty-demake-screenshot-lg.png 1024w"></figure></a></p>
-<p>Yesterday I released the game on the web at <a href="https://nate2squared.itch.io/bootyful-demake" target="_blank" rel="noopener">Itch.Io</a>, playable within the web browser. I also put the source code (messy as it was) up on <a href="https://github.com/nate2squared/Bootyful-Demake" target="_blank" rel="noopener">Github</a>.</p>
-<figure class="alignnone size-full wp-image-33"><a href="https://nate2squared.itch.io/bootyful-demake" target="_blank" rel="noopener"><img loading="lazy"  src="https://nateprojects.github.io/media/posts/18/booty-demake-instructions.png" alt="booty-demake-instructions" width="384" height="384"  sizes="(min-width: 920px) 703px, (min-width: 700px) calc(82vw - 35px), calc(100vw - 81px)" srcset="https://nateprojects.github.io/media/posts/18/responsive/booty-demake-instructions-xs.png 300w ,https://nateprojects.github.io/media/posts/18/responsive/booty-demake-instructions-sm.png 480w ,https://nateprojects.github.io/media/posts/18/responsive/booty-demake-instructions-md.png 768w ,https://nateprojects.github.io/media/posts/18/responsive/booty-demake-instructions-lg.png 1024w"></figure></a></p>
 
             ]]>
         </content>
