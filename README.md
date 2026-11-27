@@ -68,6 +68,29 @@ the vault to this repo. It is set up to:
   removed, so `_posts/x.md` in the vault becomes `_posts/x.md` here
 - leave auto-clean **off**, so it never deletes anything from the repo. To remove
   a post, delete it here on GitHub as well as in the vault.
+- ignore notes outside `Writing Projects/Blogs/creativebyways/`, even if they
+  are marked `share: true`.
+
+### Connecting Enveloppe to GitHub
+
+This is needed once per computer, and again whenever the token expires.
+
+1. Create a GitHub token at https://github.com/settings/personal-access-tokens/new
+   (a fine-grained token):
+   - **Repository access:** Only select repositories → `nateprojects.github.io`
+   - **Permissions → Repository permissions:** **Contents** read and write,
+     **Pull requests** read and write
+   - If Enveloppe won't connect with it, use a classic token instead
+     (https://github.com/settings/tokens/new?scopes=repo).
+2. In Obsidian, open **Settings → Enveloppe → GitHub configuration** and paste
+   the token into the token field.
+3. Run **Enveloppe: Test the connection to the configured repository** from the
+   command palette (Cmd+P) to confirm it connects.
+4. Optional test: in **Settings → Enveloppe → GitHub configuration**, turn on
+   **Test mode** (it writes to the vault folder `zz-enveloppe-dryrun` instead of
+   GitHub), upload one note, check the files in that folder have the same paths
+   as this repo (`_posts/...`, `media/...`), then delete the folder and turn
+   **Test mode** off again. While Test mode is on, nothing reaches GitHub.
 
 It only sends notes and images. The theme files (`_config.yml`, `_layouts/`,
 `_includes/`, `assets/`, `tags/`, `feed.json`) are maintained in this repo; the
