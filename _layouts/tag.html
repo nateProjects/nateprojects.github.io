@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<div class="home">
+  <h1 class="page-heading">Posts tagged “{{ page.tag }}”</h1>
+  {%- assign tagged = site.tags[page.tag] -%}
+  {% include post-list.html posts=tagged %}
+  <p><a href="{{ '/tags/' | relative_url }}">All tags</a></p>
+</div>

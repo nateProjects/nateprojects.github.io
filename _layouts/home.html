@@ -1,0 +1,28 @@
+---
+layout: default
+---
+<div class="home">
+  {{ content }}
+
+  {%- if paginator.posts -%}
+    {%- assign posts = paginator.posts -%}
+  {%- else -%}
+    {%- assign posts = site.posts -%}
+  {%- endif -%}
+
+  {% include post-list.html posts=posts %}
+
+  {%- if paginator.total_pages > 1 %}
+  <nav class="pager">
+    {%- if paginator.next_page %}
+    <a class="pager-older" href="{{ paginator.next_page_path | relative_url }}">&larr; Older posts</a>
+    {%- endif %}
+    <span class="pager-info">Page {{ paginator.page }} of {{ paginator.total_pages }}</span>
+    {%- if paginator.previous_page %}
+    <a class="pager-newer" href="{{ paginator.previous_page_path | relative_url }}">Newer posts &rarr;</a>
+    {%- endif %}
+  </nav>
+  {%- endif %}
+
+  <p class="rss-subscribe">subscribe <a href="{{ '/feed.xml' | relative_url }}">via RSS</a></p>
+</div>

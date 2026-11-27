@@ -1,0 +1,45 @@
+title: Creative Byways
+description: Games, stories and other creative projects by Nate.
+url: https://nateprojects.github.io
+baseurl: ""
+author: Nate
+github_username: nateProjects
+
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-paginate
+  - jekyll-redirect-from
+
+markdown: kramdown
+timezone: Europe/London
+
+# Home page lists 10 posts per page at /, /page/2/, /page/3/ ...
+paginate: 10
+paginate_path: "/page/:num/"
+show_excerpts: true
+
+# Links shown in the header menu, in this order
+header_pages:
+  - creative-resume.html
+  - curriculum-vitae.html
+  - tags/index.html
+
+minima:
+  date_format: "%-d %B %Y"
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      author: Nate
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
